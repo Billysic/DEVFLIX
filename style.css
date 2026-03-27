@@ -79,3 +79,98 @@ body {
 .content-banner {
     max-width: 600px;
 }
+
+.titulo-filme{
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+}
+
+.sinopse{
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    color: #cccccc;
+}
+
+.botoes-acao{
+    display: flex;
+    gap: 15px;
+}
+
+.btn{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-play{
+    background-color: #fff;
+    color: #000;
+}
+
+.btn-info{
+    background-color: #e50914;
+    color: #fff;
+}
+
+/* Grade de filmes */
+
+.sessao-titulo{
+    margin: 40px 0px;
+    font-size: 1.5rem;
+}
+
+.grid-filmes{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+}
+
+
+.card-filme{
+    flex: 1 1 200px;
+    max-width: 280px;
+    background-color: #1a1a1a;
+    border-radius: 4px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.card-filme:hover{
+    transform: scale(1.05);
+}
+
+.card-filme img{
+    width: 100%;
+    display: block;
+}
+
+.card-info{
+    padding: 15px;
+}
+
+.card-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nota{
+    color: #64c67d;
+    font-weight: bold;
+}
+
+.rodape{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    background-color: #e50914;
+    padding: 20px 20px;
+    margin-top: 50px;
+}
