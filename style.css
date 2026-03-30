@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+html{
+    scroll-behavior: smooth;
+}
+
 body {      
     background-color: #141414; 
     color: #fff;
@@ -125,6 +129,7 @@ body {
 }
 
 .grid-filmes{
+    margin: 25px 0;
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
@@ -173,4 +178,49 @@ body {
     background-color: #e50914;
     padding: 20px 20px;
     margin-top: 50px;
+}
+
+/* Ajustes responsivos */
+
+/* Para tablets e celulares menores que 768px */
+@media (max-width:768px) {
+
+    .flex-menu{
+        display: none;
+    }
+
+    .titulo-filme{
+        font-size: 2rem;
+    }
+
+    .sinopse{
+        font-size: 0.9rem;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .botoes-acao{
+        flex-direction: column;
+    }
+
+    .btn{
+        width: 100%;
+        justify-content: center;
+    }
+
+    
+
+}
+
+@media (max-width:480px) {
+    .grid-filmes{
+        justify-content: center;
+    }
+
+    .card-filme{
+        float: 1 1 100%;
+        max-width: 100%;
+    }
 }
